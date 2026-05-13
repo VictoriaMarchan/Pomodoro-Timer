@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pomo Timer</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="app-container">
+        
+        <div id="screen-home" class="screen active">
+            <p class="subtitle">Foque com inteligência, descanse com propósito</p>
+            <h1>POMO TIMER</h1>
+            <button onclick="changeScreen('screen-objective')">Começar</button>
+        </div>
+
+        <div id="screen-objective" class="screen">
+            <h2>Qual é o seu<br>objetivo?</h2>
+            <p class="subtitle">Tudo que é dividido em partes fica mais fácil de ser resolvido.</p>
+            <input type="text" id="task-input" placeholder="Digite sua tarefa...">
+            <button onclick="startFocus()">Iniciar<br>temporizador</button>
+        </div>
+
+        <div id="screen-timer" class="screen">
+            <div class="timer-content">
+                <h2 id="timer-title">VAMO LÁ!</h2>
+                <p id="timer-subtitle" class="subtitle">Nome da tarefa aqui</p>
+                
+                <div id="time-display">25:00</div>
+                
+                <button id="action-btn" onclick="nextPhase()" class="hidden">Começar descanso</button>
+            </div>
+
+            <img src="mascote-1.png" alt="Mascote Esquerda" class="mascot mascot-left" id="mascot-left">
+            <img src="mascote-1.png" alt="Mascote Direita" class="mascot mascot-right flipped" id="mascot-right">
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
